@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFlix</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-film"></i>
+            <h2>MovieFlix</h2>
+        </div>
+
+        <nav>
+
+            <a href="#">Home</a>
+            <a href="#movies">Movies</a>
+            <a href="#">Genre</a>
+            <a href="#">Contact</a>
+
+        </nav>
+
+        <div class="header-right">
+
+            <input type="text" id="search" placeholder="Cari film...">
+
+            <button id="darkBtn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>Unlimited Movies</h1>
+
+            <p>
+
+                Nikmati berbagai film terbaik dengan kualitas HD.
+
+            </p>
+
+            <button id="watchBtn">
+
+                Watch Now
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="movies" id="movies">
+
+        <h2>🔥 Trending Movies</h2>
+
+        <div class="movie-grid">
+
+            <!-- CARD -->
+
+            <div class="movie-card"
+                data-title="Avatar"
+                data-rating="8.9"
+                data-genre="Sci-Fi"
+                data-year="2022"
+                data-duration="2 Jam 42 Menit"
+                data-description="Jake Sully menjalani kehidupan baru di Pandora."
+                data-trailer="https://www.youtube.com/watch?v=d9MyW72ELq0">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZYNnCkfZwre4NzLGPYGR0hC8v6LopNKbKyt9Y1-gYqw&s=10">
+
+                <div class="movie-info">
+
+                    <h3>Avatar</h3>
+
+                    <p>⭐ 8.9</p>
+
+                </div>
+
+            </div>
+
+            <div class="movie-card"
+                data-title="Batman"
+                data-rating="8.8"
+                data-genre="Action"
+                data-year="2022"
+                data-duration="2 Jam 56 Menit"
+                data-description="Batman memburu pembunuh misterius di Gotham."
+                data-trailer="https://www.youtube.com/watch?v=mqqft2x_Aa4">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYlyia-b7WkqZDgQEXl2hW2Y7M0O_h_TdFBqPWyd_kww&s=10">
+
+                <div class="movie-info">
+
+                    <h3>Batman</h3>
+
+                    <p>⭐ 8.8</p>
+
+                </div>
+
+            </div>
+
+            <div class="movie-card"
+                data-title="Joker"
+                data-rating="9.0"
+                data-genre="Drama"
+                data-year="2019"
+                data-duration="2 Jam 2 Menit"
+                data-description="Arthur Fleck berubah menjadi Joker."
+                data-trailer="https://www.youtube.com/watch?v=zAGVQLHvwOY">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_nuKraTUEWIREIBVXJFW-gzXV7NX7bYSgd_dNGTxjmw&s=10">
+
+                <div class="movie-info">
+
+                    <h3>Joker</h3>
+
+                    <p>⭐ 9.0</p>
+
+                </div>
+
+            </div>
+
+            <div class="movie-card"
+                data-title="Interstellar"
+                data-rating="9.2"
+                data-genre="Sci-Fi"
+                data-year="2014"
+                data-duration="2 Jam 49 Menit"
+                data-description="Perjalanan mencari planet baru untuk umat manusia."
+                data-trailer="https://www.youtube.com/watch?v=zSWdZVtXT7E">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB7aeZ94RlZVOQ0DQdg4w_joYZxIF3B3ROV_AjkBJyoA&s=10">
+
+                <div class="movie-info">
+
+                    <h3>Interstellar</h3>
+
+                    <p>⭐ 9.2</p>
+
+                </div>
+
+            </div>
+
+            <div class="movie-card"
+                data-title="Dune"
+                data-rating="8.7"
+                data-genre="Adventure"
+                data-year="2024"
+                data-duration="2 Jam 35 Menit"
+                data-description="Paul Atreides berjuang di planet Arrakis."
+                data-trailer="https://www.youtube.com/watch?v=Way9Dexny3w">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRylJUeDX0A3szgi45w98Mu_lnGQ20a5PErFHJsrPV9CA&s=10">
+
+                <div class="movie-info">
+
+                    <h3>Dune</h3>
+
+                    <p>⭐ 8.7</p>
+
+                </div>
+
+            </div>
+
+            <div class="movie-card"
+                data-title="Deadpool"
+                data-rating="8.8"
+                data-genre="Action"
+                data-year="2024"
+                data-duration="2 Jam 8 Menit"
+                data-description="Deadpool kembali dengan aksi dan komedi."
+                data-trailer="https://www.youtube.com/watch?v=73_1biulkYk">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ05l9bfHtdi6AvhNTNhYTQ-CFgnYmEYOVk1v_LybY8Cg&s=10">
+
+                <div class="movie-info">
+
+                    <h3>Deadpool</h3>
+
+                    <p>⭐ 8.8</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="modal" id="movieModal">
+
+        <div class="modal-content">
+
+            <span class="close">&times;</span>
+
+            <img id="modalImage" src="">
+
+            <h2 id="modalTitle"></h2>
+
+            <p><b>⭐ Rating :</b> <span id="modalRating"></span></p>
+
+            <p><b>🎬 Genre :</b> <span id="modalGenre"></span></p>
+
+            <p><b>📅 Tahun :</b> <span id="modalYear"></span></p>
+
+            <p><b>⏰ Durasi :</b> <span id="modalDuration"></span></p>
+
+            <p id="modalDescription"></p>
+
+            <a id="modalTrailer" target="_blank">
+
+                <button>▶ Tonton Trailer</button>
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <h3>MovieFlix</h3>
+
+        <p>
+
+            © 2026 MovieFlix
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
